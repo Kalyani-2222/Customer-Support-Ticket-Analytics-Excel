@@ -1,0 +1,1 @@
+This Excel dashboard helps a company monitor customer support performance by tracking ticket volume, SLA breaches, backlog, resolution time, and customer satisfaction. It provides clear insights into where the support team should focus next to reduce delays and improve service quality.
